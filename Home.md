@@ -6,3 +6,9 @@
 * `git push origin <version>`
 * `pom.xml`: Increase version and add `-SNAPSHOT` in \<version\>
 * Commit + Push
+
+## How to publish a major version
+
+Before increasing the version and adding `-SNAPSHOT`:  
+Run `mvn package` and backup `target/opal-batch.jar`.  
+It should be added as "binary" to the respective [release](https://github.com/projekt-opal/batch/releases).
